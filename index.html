@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lista de Compras - Copa (EUA)</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-flag" aria-hidden></div>
+  <main class="card">
+    <header>
+      <h1>Lista de Compras — Viagem Copa (EUA)</h1>
+      <p class="subtitle">Prepare-se para ver o Brasil jogar — organize tudo aqui.</p>
+    </header>
+
+    <section class="controls">
+      <div class="input-wrap">
+        <input id="new-item" placeholder="Adicione item (ex: carregador, lanche)" autocomplete="off">
+        <button id="add-btn" class="btn primary">Adicionar</button>
+      </div>
+      <button id="clear-btn" class="btn ghost">Remover marcados</button>
+    </section>
+
+    <ul id="items" class="items" aria-live="polite"></ul>
+
+    <footer class="footer">Marcando um item exibe uma pequena animação de confete — bom jogo!</footer>
+  </main>
+
+  <div id="confetti-root" class="confetti-root" aria-hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
